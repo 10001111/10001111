@@ -4,6 +4,7 @@
 <p align="center">
   I build web and desktop apps fast by pairing solid fundamentals with AI tools like Claude Code and Codex.<br/>
   Open to freelance projects and team collaborations.
+  I work as a Project Manager for each software project using AI as the developer instead of me as the developer. I create the PRDs, milestones, and prompts using prompt engineering. To give them to the AI and help it navigate it and finish each software project 
 </p>
 
 <p align="center">
