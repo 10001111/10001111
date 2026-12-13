@@ -20,6 +20,10 @@ I'm a self-taught developer who learns by building. My focus is turning ideas in
 
 AI is part of my everyday workflow. I use it to plan architecture, write and review code, and ship faster, while I own the decisions, the testing, and the final result.
 
+Who is actively learning Computer science through precise research and active questioning through active software building that works.
+Have learned coding through codecademy and continue using it but not recently. Have made, but not finished, a curriculum about learning coding languages just for me or for others to practice and improve skills, not theoretical but mental skill too.
+Alongside a software project by the name of ActiveThinking is my most favorite project, not what you can learn from it but how the website looks and navigation.
+
 - 🔭 **Currently building:** *Active Thinking*, a web app
 - 🎯 **Looking for:** freelance clients and team projects (paid or open source)
 - 💬 **Ask me about:** Python, React, Electron desktop apps, AI-assisted development
