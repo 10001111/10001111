@@ -66,7 +66,8 @@ AI is part of my everyday workflow. I use it to plan architecture, write and rev
   **[codebase](https://github.com/10001111/codebase)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
   **[katalepsis](https://github.com/10001111/katalepsis)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
   **[e-commerce](https://github.com/10001111/e-commerce)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
-   **[taskboard](https://github.com/10001111/taskboard)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
+  **[taskboard](https://github.com/10001111/taskboard)**| <!-- TODO: one line on what it does --> | <!-- TODO --> |
+  **[Verdent-Realms](https://github.com/10001111/Verdent-Realms)**| <!-- TODO: one line on what it does --> | <!-- TODO --> |
 
 ➡️ See everything else in my [repositories](https://github.com/10001111?tab=repositories).
 
