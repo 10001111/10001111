@@ -33,9 +33,9 @@ AI is part of my everyday workflow. I use it to plan architecture, write and rev
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 
 **Frontend**
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -62,10 +62,10 @@ AI is part of my everyday workflow. I use it to plan architecture, write and rev
 |---|---|---|
 | **[Active Thinking](#)** *(in progress)* | <!-- TODO: one line on what it does and who it's for --> | <!-- TODO --> 
 | **[rusttemp](https://github.com/10001111/rusttemp)** | <!-- TODO: one line on what it does --> | <!-- TODO --> |
-| **[pgvault-app](https://github.com/10001111/pgvault-app)** | <!-- TODO: one line on what it does --> | <!-- TODO --> |
-  **[codebase](https://github.com/10001111/codebase)** | <!-- TODO: one line on what it does --> | <!-- TODO --> |
-  **[katalepsis](https://github.com/10001111/katalepsis)** | <!-- TODO: one line on what it does --> | <!-- TODO --> |
-  **[e-commerce](https://github.com/10001111/e-commerce)** | <!-- TODO: one line on what it does --> | <!-- TODO --> |
+| **[pgvault-app](https://github.com/10001111/pgvault-app)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
+  **[codebase](https://github.com/10001111/codebase)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
+  **[katalepsis](https://github.com/10001111/katalepsis)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
+  **[e-commerce](https://github.com/10001111/e-commerce)** *(in progress)*| <!-- TODO: one line on what it does --> | <!-- TODO --> |
 
 ➡️ See everything else in my [repositories](https://github.com/10001111?tab=repositories).
 
