@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/brian-c-923465391"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/10001111"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://img.shields.io/badge/Discord-romel__l-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: romel_l"/>
+  <img src="https://img.shields.io/badge/Discord-romel_l-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: romel_l"/>
 </p>
 
 ---
