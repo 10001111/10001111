@@ -100,7 +100,7 @@ Alongside a software project by the name of ActiveThinking is my most favorite p
 - 🧭 **How I work:** I write the PRD, plan the milestones, and direct AI coding agents through each stage, then review and test the result
 - 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=10001111&show_icons=true&hide_border=true&hide_rank=true&hide=prs,issues,contribs" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=10001111&show_icons=true&hide_border=true&hide=prs,issues,contribs" alt="GitHub stats"/>
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=10001111&layout=compact&hide_border=true" alt="Top languages"/>
 </p>
 
