@@ -72,11 +72,11 @@ Alongside a software project by the name of ActiveThinking is my most favorite p
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Active Thinking](#)** *(in progress)* | <!-- TODO: one line on what it does and who it's for --> | <!-- TODO --> |
+| **[Active Thinking](#)** *(in progress)* | Learn philosophy, psychology and critical thinking as connected subjects, with sourced lessons, check questions, progress tracking, notes and lesson discussions | React 19, TypeScript, Express 5, PostgreSQL 18 |
 | **[rusttemp](https://github.com/10001111/rusttemp)** | Terminal CPU and GPU monitor for Windows and Linux: temperatures, clocks, load, power and throttling | Rust |
 | **[pgvault-app](https://github.com/10001111/pgvault-app)** *(in progress)* | A desktop take on Supabase Studio for your local PostgreSQL server: browse and edit tables, run SQL, manage RLS policies, auth users and storage, back up and restore, and track schema changes, with an MCP server for VS Code | Python, PySide6, PostgreSQL, MCP |
 | **[codebase](https://github.com/10001111/codebase)** *(in progress)* | <!-- TODO: one line on what it does --> | <!-- TODO --> |
-| **[katalepsis](https://github.com/10001111/katalepsis)** *(in progress)* | Learn philosophy, psychology and critical thinking as connected subjects, with sourced lessons, check questions, progress tracking, notes and lesson discussions | React 19, TypeScript, Express 5, PostgreSQL 18 |
+| **[katalepsis](https://github.com/10001111/katalepsis)** *(in progress)* | <!-- TODO: one line on what it does --> | <!-- TODO --> |
 | **[e-commerce](https://github.com/10001111/e-commerce)** *(in progress)* | <!-- TODO: one line on what it does --> | <!-- TODO --> |
 | **[taskboard](https://github.com/10001111/taskboard)** | A simple to-do board where every task is a card, with a browser frontend talking to a Flask API over JSON | Python, Flask, PostgreSQL |
 | **[Verdent-Realms](https://github.com/10001111/Verdent-Realms)** *(in progress)* | Adds 20 new tree species to Minecraft, each with its own logs, planks, leaves and saplings, growing in the Overworld, caves, the Nether and the End. No client mod needed | Paper / Spigot plugin |
